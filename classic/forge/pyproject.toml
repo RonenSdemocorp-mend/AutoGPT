@@ -12,7 +12,7 @@ python = "^3.10"
 agbenchmark = { path = "../benchmark", optional = true }
 # agbenchmark = {git = "https://github.com/Significant-Gravitas/AutoGPT.git", subdirectory = "benchmark", optional = true}
 aiohttp = "^3.8.5"
-anthropic = "^0.25.1"
+anthropic = "^0.125.0"
 beautifulsoup4 = "^4.12.2"
 boto3 = "^1.33.6"
 charset-normalizer = "^3.1.0"
@@ -40,7 +40,7 @@ playsound = "~1.2.2"
 pydantic = "^2.7.2"
 python-docx = "*"
 python-dotenv = "^1.0.0"
-python-multipart = "^0.0.7"
+python-multipart = "^0.0.34"
 pylatexenc = "*"
 pypdf = "^3.1.0"
 pyyaml = "^6.0"
@@ -53,7 +53,7 @@ tenacity = "^8.2.2"
 tiktoken = ">=0.7.0,<1.0.0"
 toml = "^0.10.2"
 uvicorn = { extras = ["standard"], version = ">=0.23.2,<1" }
-watchdog = "4.0.0"
+watchdog = "4.0.2"
 webdriver-manager = "^4.0.2"
 
 [tool.poetry.extras]
